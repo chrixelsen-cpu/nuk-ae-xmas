@@ -31,6 +31,9 @@ main{position:relative;z-index:1}
 .kicker{font:700 15px "LXGW WenKai TC",serif;color:var(--red);text-align:center;margin:0}
 h1{font:700 clamp(28px,6.4vw,44px)/1.12 "LXGW WenKai TC",serif;text-align:center;margin:6px 0 4px;text-wrap:balance;color:var(--pine)}
 .sub{text-align:center;color:var(--muted);margin:0 0 20px;font-family:"LXGW WenKai TC",serif;font-size:17px}
+.note{font-family:"LXGW WenKai TC",serif;font-size:17px;line-height:1.85;color:#3b352d;text-align:center;margin:12px auto 22px;max-width:30em}
+.note p{margin:0 0 8px}
+.note .sign{color:var(--red);font-size:15px;margin-top:12px}
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .facts li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;align-items:baseline;border-top:1px dashed var(--line);padding-top:10px}
 .facts b{font-weight:700;color:var(--red);font-size:14px}
@@ -156,7 +159,7 @@ body.revealed .card{opacity:1;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
       <div class="e-back"></div>
       <div class="letter"><small>高雄大學應用經濟學系</small><b>耶誕晚會邀請函</b></div>
       <div class="e-front"></div>
-      <div class="addr">To 親愛的你</div>
+      <div class="addr">Merry Christmas</div>
       <div class="flap"></div>
       <div class="wax"><svg viewBox="24 10 72 72"><use href="#snowman" width="120" height="170"/></svg></div>
     </div>
@@ -174,7 +177,12 @@ body.revealed .card{opacity:1;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
       </div>
       <p class="kicker">高雄大學應用經濟學系 耶誕晚會</p>
       <h1>經勾貝 經勾貝<br>經勾 all the way</h1>
-      <p class="sub">誠摯邀請你來應經耶誕晚會一起過節 ☃️</p>
+      <div class="note">
+        <p>期末將至，先把報告和考試放進雪堆裡吧！</p>
+        <p>今年耶誕，應經系學會把管院 201 布置成一場冬日派對：有熱騰騰的晚餐、三道關卡的團體遊戲，還有神秘的盲盒競標等你來搶。</p>
+        <p>穿上一點紅與綠，揪上同學和老師，一起來過一個暖暖的耶誕夜。</p>
+        <p class="sign">應用經濟學系 系學會 敬邀</p>
+      </div>
       <ul class="facts">
         <li><b>時間</b><span><span class="nowrap">115/12/17（四）</span> <span class="nowrap">18:00–21:00</span><br><small style="color:var(--muted)">17:40 開放簽到</small></span></li>
         <li><b>地點</b><span>管院 201</span></li>
